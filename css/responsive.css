@@ -1,0 +1,87 @@
+@media screen and (max-width: 462px) {
+  .meals,
+  .part,
+  .header {
+    width: 100%;
+  }
+}
+
+@media screen and (min-width: 461px) and (max-width: 768px) {
+  .meals,
+  .part {
+    width: 100%;
+  }
+}
+@media screen and (min-width: 767px) and (max-width: 992px) {
+  .meals,
+  .part {
+    width: 50%;
+  }
+}
+@media screen and (min-width: 991px) and (max-width: 1200px) {
+  .meals,
+  .part {
+    width: 25%;
+  }
+}
+
+/* ******************************************************************** */
+
+/* (min-width:492px) and (max-width:768px) */
+
+@media screen and (min-width: 492px) and (max-width: 767px) {
+  .sectiontwo img {
+    position: relative;
+    width: 100%;
+    border-radius: 10%;
+  }
+}
+
+@media screen and (min-width: 492px) and (max-width: 767px) {
+  .content {
+    position: absolute;
+    top: 0%;
+    background-color: rgba(0, 0, 0, 0.3);
+    color: white;
+    width: 100%;
+    font-size: 14px;
+    text-align: center;
+    margin-top: 0;
+  }
+}
+@media screen and (min-width: 492px) and (max-width: 767px) {
+  .sectiontwo {
+    position: relative;
+    width: 68%;
+    text-align: center;
+    margin-top: 0;
+  }
+}
+
+/* ******************************************************************** */
+
+/*   (min-width:767px) and (max-width:992px)  */
+@media screen and (min-width: 767px) and (max-width: 992px) {
+  .sectiontwo img {
+    width: 50%;
+    font-size: 20px;
+    margin: auto;
+  }
+}
+
+@media screen and (min-width: 767px) and (max-width: 992px) {
+  .content {
+    width: 50%;
+    font-size: 20px;
+    padding: 33px;
+    margin: auto;
+    text-align: center;
+  }
+}
+@media screen and (min-width: 492px) and (max-width: 792px) {
+  .inform {
+    width: 70%;
+    margin: auto;
+    margin-top: 10px;
+  }
+}

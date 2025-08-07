@@ -1,0 +1,186 @@
+header {
+  background-image: url(../image2/apple.jpg);
+  height: 100vh;
+  background-size: cover;
+  background-position: center center;
+  text-align: center;
+  color: azure;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+a.nav-link {
+  color: white;
+  position: relative;
+}
+.fa-apple {
+  --fa: "\f179";
+  font-size: 26px;
+}
+nav.navbar.navbar-expand-lg.navbar-dark.bg-\#fff.fixed-top {
+  background-color: #000000b5;
+}
+
+div#navbarSupportedContent {
+  font-size: large;
+}
+a.navbar-brand {
+  font-size: larger;
+}
+header h1 {
+  font-size: 60px;
+  font-weight: 900;
+}
+header p {
+  font-size: 60px;
+}
+.layer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(0, 0, 0, 0.5);
+  height: 100%;
+  width: 100%;
+}
+/* //////////////////////////////////////// */
+
+#section {
+  background-color: rgb(248 248 248);
+  margin-top: 40px;
+}
+.items {
+  position: relative;
+  transition: transform 1s;
+  background-color: rgb(221 220 227);
+  border-radius: 50px;
+}
+.photos {
+  border-radius: 20px;
+}
+
+.content {
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  bottom: 5px;
+  right: 5px;
+  transition: transform 0.3s, opacity 0.3s;
+  transform: translateY(5px);
+  background-color: rgba(255, 255, 255, 0.9);
+  opacity: 0;
+  border-radius: 20px;
+}
+.items:hover .content {
+  transform: translateY(0px);
+  opacity: 1;
+}
+
+.items h6 {
+  transform: translateY(-10px);
+  transition: transform 0.3s;
+  font-size: 22px;
+}
+.items:hover h6 {
+  transform: translateY(0px);
+}
+.items .icons {
+  transform: translateY(10px);
+  transition: transform 0.3s;
+}
+.items:hover .icons {
+  transform: translateY(0px);
+}
+.items .icon {
+  padding: 15px;
+  width: 25px;
+  height: 25px;
+  background-color: black;
+  color: white;
+  margin: 3px;
+  border-radius: 50%;
+  border: 2px solid black;
+}
+.icon:hover {
+  background-color: white;
+  color: black;
+}
+
+button.btn.btn-primary.align-items-center {
+  position: absolute;
+  right: 35%;
+  border-radius: 15px;
+  width: 30%;
+  font-size: 17px;
+  opacity: 0;
+  transition: opacity 2s, transform 1s;
+  transform: translateY(40px);
+  font-weight: 700;
+}
+.items:hover button.btn.btn-primary.align-items-center {
+  opacity: 1;
+  transform: translateY(20px);
+}
+.nav-pills .nav-link {
+  border-radius: var(--bs-nav-pills-border-radius);
+
+  font-size: 20px;
+}
+button#pillsss {
+  color: black;
+  background: none;
+}
+.nav-pills .nav-link.active {
+  color: white;
+  background-color: #000000;
+}
+
+/* /////////Mack-book/////////// */
+#Mack {
+  background-color: rgb(0, 0, 0);
+  height: 80vh;
+  color: white;
+  font-size: 30px;
+}
+.mbook {
+  margin-top: 50px;
+}
+button.btn.btn-primary {
+  border-radius: 30px;
+
+  font-weight: 600;
+}
+#Mack img {
+  margin-top: 57px;
+}
+#scroll {
+  background-color: #f8f8f8;
+  margin-bottom: 10px;
+}
+.docu {
+  background-color: rgba(229, 229, 229, 0.08);
+}
+.docu .items-4 .par {
+  font-size: x-large;
+}
+.hambozo {
+  font-size: 40px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+.hambozo-2 {
+  font-size: 25px;
+}
+.items-4 img {
+  /* margin-left: 10px; */
+  transform: translatex(70%);
+}
+.fooot {
+  background-color: rgba(229, 229, 229, 0.08);
+  min-height: 100vh;
+}
+.fooot .log-iconse {
+  font-size: 25px;
+}
+body {
+  scroll-behavior: smooth;
+}
